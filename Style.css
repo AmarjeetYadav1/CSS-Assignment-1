@@ -1,0 +1,41 @@
+h1{
+    color: red;
+}
+h2{
+    color: rgb(20, 171, 20);
+    font-style: italic;
+}
+.highlights{
+    background-color: yellow;
+    font-weight: bold;
+}
+.underline{
+    text-decoration: underline;
+    font-style: italic;
+}
+ul{
+    display: list-item;
+    color: brown;
+    letter-spacing: 5px;
+    
+}
+.span2{
+    background-color: yellow;
+    font-weight: bold
+}
+.p{
+    color: brown;
+    font-size: large;
+}
+#p{
+    color: brown;
+    font-size: 10px;
+}
+#p1{
+    color: brown;
+    font-style: italic;
+}
+#a{
+    color: brown;
+    background-color: yellow;
+}
